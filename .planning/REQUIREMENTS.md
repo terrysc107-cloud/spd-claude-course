@@ -13,7 +13,7 @@ These are the v1 requirements derived from PROJECT.md. They will be refined and 
 - **PROD-01** Landing page communicates the hero promise (design / beautiful reports & decks) above the fold with a screenshot-quality demo
 - **PROD-02** Landing page has dual framing: SPD pro framing AND educator/consultant framing, switchable via a tab or single page section
 - **PROD-03** Landing page has a 3-min screen recording of Terry's real morning brief above the fold as a sales hook (no platform feature — just the recording)
-- **PROD-04** A pricing card showing single one-time price ($299–499 TBD) with "What you get" bullets
+- **PROD-04** A pricing card showing single one-time price of **$499** (locked 2026-04-29) with "What you get" bullets
 - **PROD-05** A "Where this goes" section that previews the consult upsell at the bottom of the marketing page
 
 ## Auth & Access (AUTH-*)

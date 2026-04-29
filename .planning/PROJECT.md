@@ -17,9 +17,23 @@ A working SPD professional pays once, and within a single afternoon they own a C
 
 The course is a **gateway product**, not the primary revenue line. Course revenue is welcome; the real monetization is **personal AI-development consulting** for SPD departments and educators. Students who finish a module and want it done at department scale become qualified consult leads.
 
-Same content, two framings on the landing page:
+Same content, two framings on the landing page (**dual-framing locked 2026-04-29**):
 - **For SPD pros** — "Save 5+ hours a week. Stop dreading the next committee deck."
 - **For SPD educators / consultants** — "Add agentic AI to your service line."
+
+## Primary Buyer Persona (locked 2026-04-29)
+
+**Maria — SPD educator at a 400-bed health system.**
+
+- Runs in-services, competency check-offs, and onboarding for ~60 CRCST/CIS staff across two campuses.
+- Has institutional access to a small education budget (~$30–80k/year) but no developer resources.
+- Spends Sunday nights making slides for Monday huddles and quarterly committee decks.
+- Buys at $499 to stop dreading slide-making; her primary felt pain is the *time and ugliness* of weekly/monthly deliverables.
+- Strongest persona-to-hero-promise fit: the design lead use case (module 6) is exactly her Sunday-night problem.
+
+**Secondary persona (case-study / email list, not the v1 buyer headline):** James, SPD manager at a 250-bed community hospital — owns monthly QA reports and AAMI policy updates.
+
+**Conversion persona (consult target, not the buyer headline):** Dana, SPD director / aspiring independent consultant — buys the course as a stepping stone to a consult engagement.
 
 ## Hero Promise (locked 2026-04-27)
 
@@ -44,12 +58,16 @@ Lead use case for marketing: **module 6 (Claude design / beautiful reports & dec
 - **No PHI ever.** All teaching examples use de-identified or fabricated data. The course explicitly teaches HIPAA-safe Claude Code usage.
 - **Gateway-to-consult, not a Coursera competitor.** Every module ends with "what this looks like at department scale" → consult CTA.
 
-## Pricing Direction (not locked)
+## Pricing (locked 2026-04-29)
 
-$299–499 one-time. Higher than $49 because:
-- Qualified leads convert to consults far better than impulse buyers
-- $299–499 signals professional tooling, not a content-skimmer course
-- Lower support burden than a high-volume low-priced course
+**$499 one-time, lifetime access.**
+
+Rationale:
+- Course is a *gateway* to AI consulting — qualified leads matter more than course volume. Higher price filters for serious, deliberate buyers more likely to convert to a $5k–25k consult engagement.
+- $499 signals professional tooling, not a content-skimmer course — keeps the room with Maria's institutional-budget mindset rather than a $49 impulse-purchase audience.
+- Out-of-pocket-affordable for the secondary persona (James) without budget approval, while still inside Maria's discretionary education spend.
+- Lower support burden than a high-volume low-priced course — fewer "is this for me?" tickets, fewer refund requests.
+- Easier to lower than to raise: if beta cohort feedback shows the price is choking conversion without lifting consult quality, drop to $399. Locking high preserves optionality.
 
 ## Stack
 

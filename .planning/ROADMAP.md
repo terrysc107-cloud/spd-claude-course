@@ -10,7 +10,7 @@
 
 ## Phases (v1 ships after phase 08)
 
-- [ ] **Phase 01: Product Clarity** — Hero promise, buyer persona, lead use case, pricing — confirm everything in PROJECT.md is right before we build it
+- [x] **Phase 01: Product Clarity** — Hero promise, buyer persona, lead use case, pricing — confirm everything in PROJECT.md is right before we build it *(locked 2026-04-29)*
 - [ ] **Phase 02: Core User Flow Clarity** — Map the visitor → buyer → student → consult-lead journey end-to-end
 - [ ] **Phase 03: Frontend Foundation** — Clone `claude-code-platform/` template into this repo, swap branding, set up SPD design system
 - [ ] **Phase 04: Core Experience Completion** — Lesson player, dashboard, resume button, mark-complete, mobile sidebar

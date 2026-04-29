@@ -6,13 +6,15 @@ SPD Claude Course is a **paid micro-course platform** that teaches Sterile Proce
 
 The course is a **gateway product** — primary monetization is personal AI-development consulting; course revenue is secondary.
 
-**Core loop:** Visitor lands → sees design demo → buys ($299–499) → completes 6 modules → books a consult.
+**Core loop:** Visitor lands → sees design demo → buys ($499) → completes 6 modules → books a consult.
 
 ## Strategic Positioning
 
 - **Hero promise:** "Turn Claude Code into your SPD assistant — beautiful reports, brand-compliant decks, AAMI/ANSI-aligned policies, and your own Monday-morning trend brief."
 - **Lead use case:** module 6 (Claude design / beautiful reports & decks)
-- **Buyer persona:** SPD pros (managers, directors, educators) AND aspiring SPD educator/consultants — same content, two framings
+- **Primary buyer persona (locked 2026-04-29):** Maria — SPD educator at a 400-bed health system. Runs in-services, owns slide decks for Monday huddles and quarterly committees. Buys at $499 to stop dreading slide-making.
+- **Dual framing (locked 2026-04-29):** retain both SPD-pro and educator/consultant framings on the landing page — same content, two callouts.
+- **Price (locked 2026-04-29):** $499 one-time, lifetime access. Filters for qualified consult leads over impulse volume.
 - **Differentiator:** Terry uniquely owns this niche (Director of SPD at Virtua + ATS sterile processing education company)
 
 ## Module List (locked)
@@ -116,8 +118,9 @@ Phases sourced from `~/Documents/Codex/2026-04-25-connect-to-the-rei-app-on/mast
 ```
 
 ### Current Status
-- [ ] Phase 01: Product Clarity — **NEXT**
-- [ ] Phases 02–08: not started
+- [x] Phase 01: Product Clarity — locked 2026-04-29
+- [ ] Phase 02: Core User Flow Clarity — **NEXT**
+- [ ] Phases 03–08: not started
 - [ ] Phases 09–11: deferred (post-launch)
 
 ## What NOT to Build
